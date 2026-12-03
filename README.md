@@ -29,16 +29,16 @@
 GOLEM is developed and tested on Ubuntu 26 with Python 3.12. Building it from source requires:
 
 - Ubuntu 26 (24 may also work)
-- Python 3.12 including `venv` and development headers
+- Python 3.12 including `venv` and development headers (the core method also works with Python 3.14, but the visualization does not)
 - A C++ compiler supporting C++17 and build tools
 
-On Ubuntu, install Python 3.12 alongside your existing Python.
+On Ubuntu 26, install Python 3.12 alongside your existing Python
 ```sh
 sudo apt install software-properties-common -y
 sudo add-apt-repository ppa:deadsnakes/ppa -y
 sudo apt install python3.12 python3.12-dev python3.12-venv -y
 ```
-and build tools
+and also install build tools
 ```sh
 sudo apt install build-essential
 ```
@@ -87,7 +87,7 @@ You can also use the `experiments/run_all.py` script to run our method on many d
 <details>
 <summary> <h3>Visualization</h2></summary>
 
-GOLEM ships with a custom interactive OpenGL visualization.
+GOLEM ships with a custom, interactive OpenGL visualization.
 
 ### System dependencies
 
@@ -144,7 +144,7 @@ uses `configs/default.yaml` as a baseline parametrization, and only overrides th
 
 Implementing a custom dataloader is easy. Copy an existing dataloader file. Rename the file and the python class inside to your liking, e.g., `MyDataloader` inside `src/python/mydataloader.py`. Modify the `__getitem__` and `__init__` function to your needs. Optionally you can also implement the `gt_poses()` method to enable automatic evaluation at the end of a run.
 
-To execute GOLEM method using your dataloader, you now only have to overwrite the `--dataloader.type` argument with the name of your class. Example:
+To execute our method using your dataloader, you now only have to overwrite the `--dataloader.type` argument with the name of your class. Example:
 
 ```sh
 python3 src/python/cli.py \
