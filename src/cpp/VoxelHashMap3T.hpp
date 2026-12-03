@@ -128,17 +128,6 @@ struct VoxelHashMap3T {
         const Eigen::Matrix<T,3,1> center = pose.translation().template cast<T>();
         T max_squared_distance = max_dist * max_dist;
         V center_voxel = calculate_voxel(center);
-
-        /*
-        for (auto it = map.begin(); it != map.end();) {
-            const auto &[voxel, voxel_points] = *it;
-            T squared_distance = (center_voxel - voxel).squaredNorm();
-            if(squared_distance > max_squared_distance) {
-                it = map.erase(it);
-            } else {
-                ++it;
-            }
-        }*/
         // Might be faster than the above
         // Use a vector to store keys to erase
         std::vector<V> keys_to_erase;

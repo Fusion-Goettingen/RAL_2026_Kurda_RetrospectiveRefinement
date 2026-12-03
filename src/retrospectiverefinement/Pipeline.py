@@ -65,11 +65,11 @@ class Pipeline:
         if self.config.posegraph.optimize:
             self.graph.optimize(self.config.posegraph.gating_distance, self.config.posegraph.tau, self.config.posegraph.min_optimization_magnitude, self.config.posegraph.max_iterations,self.config.posegraph.only_last)
         
-        opitimized_nodes = self.graph.nodes()
-        opitimized_poses = np.array([e.pose for e in opitimized_nodes])
+        optimized_nodes = self.graph.nodes()
+        opitimized_poses = np.array([e.pose for e in optimized_nodes])
 
-        opitimized_ids = np.array([e.id for e in opitimized_nodes])
-        current_node = opitimized_nodes[-1]
+        opitimized_ids = np.array([e.id for e in optimized_nodes])
+        current_node = optimized_nodes[-1]
         self.pose_estimates.append(current_node.pose)
         self.keyframe_poses = opitimized_poses[np.searchsorted(opitimized_ids, self.keyframe_ids)].tolist()
 
