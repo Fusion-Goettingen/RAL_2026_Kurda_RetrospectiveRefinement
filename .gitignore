@@ -4,3 +4,7 @@ paper/plots
 **/*_gt_kitti.txt
 **/*_gt.npy
 **/*_poses.npy
+**/*.g2o
+**/*.png
+**/*_poses_tum.txt
+**/*_gt_tum.txt
