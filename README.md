@@ -76,7 +76,7 @@ python3 src/python/cli.py \
     --preprocessing.deskew False
 ```
 
-You can also use the `experiments/run_all.py` script to run our method on many differenty datasets sequentially. For this, adjust the paths in `experiments/experiment_utils.py` to point to your datases and execute all experiments with `python3 experiments/run_all.py`. The script does not print to stdout. Progress and errors are logged to a `.log` file for later inspection
+You can also use the `experiments/run_all.py` script to run our method on many differenty datasets sequentially. For this, adjust the paths in `experiments/experiment_utils.py` to point to your datasets and execute all experiments with `python3 experiments/run_all.py`. The script does not print to stdout. Progress and errors are logged to a `.log` file for later inspection.
 
 
 </details>
