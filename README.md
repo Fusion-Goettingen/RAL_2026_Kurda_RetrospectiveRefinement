@@ -36,11 +36,9 @@ source requires:
 On Ubuntu, install the system dependencies with:
 
 ```sh
-sudo apt install \
-    build-essential \
-    python3.12 \
-    python3.12-dev \
-    python3.12-venv
+sudo apt install software-properties-common -y
+sudo add-apt-repository ppa:deadsnakes/ppa -y
+sudo apt install build-essential python3.12 python3.12-dev python3.12-venv -y
 ```
 
 ### Installation
