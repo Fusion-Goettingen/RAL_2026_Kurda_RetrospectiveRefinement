@@ -26,19 +26,21 @@
 
 ### Requirements
 
-GOLEM is developed and tested on Ubuntu 24 and Ubuntu 26 with Python 3.12. Building it from
-source requires:
+GOLEM is developed and tested on Ubuntu 26 with Python 3.12. Building it from source requires:
 
-- Python, preferably 3.12, including `venv` and development headers
-- A C++ compiler supporting C++17
-- Standard Linux build tools
+- Ubuntu 26 (24 may also work)
+- Python 3.12 including `venv` and development headers
+- A C++ compiler supporting C++17 and build tools
 
-On Ubuntu, install the system dependencies with:
-
+On Ubuntu, install Python 3.12 alongside your existing Python.
 ```sh
 sudo apt install software-properties-common -y
 sudo add-apt-repository ppa:deadsnakes/ppa -y
-sudo apt install build-essential python3.12 python3.12-dev python3.12-venv -y
+sudo apt install python3.12 python3.12-dev python3.12-venv -y
+```
+and build tools
+```sh
+sudo apt install build-essential
 ```
 
 ### Installation
@@ -59,7 +61,7 @@ The first installation may take a few minutes because the C++ extension and its 
 <details>
 <summary> <h2>Usage (Basic)</h2></summary>
 
-We provide a simple CLI interface for running our method on several datasets. The following code executes our method on sequence 04 of the KITTI-odometry dataset
+We provide a simple CLI interface for running our method. The following code executes our method on sequence 04 of the KITTI-odometry dataset:
 ```sh
 KITTI_BASE_DIR=/path/to/kitti
 OUT_DIR=./out/baseline
@@ -73,7 +75,9 @@ python3 src/python/cli.py \
     --dataloader.max_range 80 \
     --preprocessing.deskew False
 ```
-or modify and run `run_experiments.sh` to execute our method on all datasets
+
+You can also use the `experiments/run_all.py` script to run our method on many differenty datasets sequentially. For this, adjust the paths in `experiments/experiment_utils.py` to point to your datases and execute all experiments with `python3 experiments/run_all.py`. The script does not print to stdout. Progress and errors are logged to a `.log` file for later inspection
+
 
 </details>
 

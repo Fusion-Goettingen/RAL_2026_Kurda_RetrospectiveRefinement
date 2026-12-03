@@ -11,8 +11,7 @@ for seq in ["00","01","02","03","04","05","06","07","08","09","10"]:
         "--dataloader.base_dir", KITTI_BASE_DIR,
         "--dataloader.seq", seq,
         "--dataloader.max_range", 80,
-        "--preprocessing.deskew", False,
-        "-v"
+        "--preprocessing.deskew", False
     ]
     try:
         launch_with_params(params,out_path)

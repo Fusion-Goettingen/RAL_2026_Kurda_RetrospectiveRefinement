@@ -49,8 +49,5 @@ def launch_with_params(params):
 KITTI_BASE_DIR = f"/path/to/KITTI-odometry"
 MULRAN_BASE_DIR = f"/path/to/MulRan"
 ODYSSEY_BASE_DIR = f"/path/to/odyssey_rev1"
-KITTI_BASE_DIR = f"/run/media/aaron/dataset-ssd/datasets/KITTI-odometry"
-MULRAN_BASE_DIR = f"/run/media/aaron/dataset-ssd/datasets/MulRan"
-ODYSSEY_BASE_DIR = f"/run/media/aaron/dataset-ssd/datasets/odyssey_rev1"
 
 launch_with_params = launch_local
