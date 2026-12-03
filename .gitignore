@@ -8,3 +8,5 @@ paper/plots
 **/*.png
 **/*_poses_tum.txt
 **/*_gt_tum.txt
+**/timings.txt
+paper/estimates/ours*/**/*.log
