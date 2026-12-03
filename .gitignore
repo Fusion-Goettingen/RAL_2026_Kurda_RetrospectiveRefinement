@@ -1,3 +1,6 @@
 .venv
 __pycache__
 paper/plots
+**/*_gt_kitti.txt
+**/*_gt.npy
+**/*_poses.npy
