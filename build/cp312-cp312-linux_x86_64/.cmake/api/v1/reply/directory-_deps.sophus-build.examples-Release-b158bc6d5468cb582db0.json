@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "_deps/sophus-build/examples",
+		"source" : "build/cp312-cp312-linux_x86_64/_deps/sophus-src/examples"
+	}
+}

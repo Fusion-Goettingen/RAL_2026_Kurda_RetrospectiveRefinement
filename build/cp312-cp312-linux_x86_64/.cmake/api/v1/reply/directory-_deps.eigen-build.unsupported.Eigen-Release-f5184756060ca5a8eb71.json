@@ -1,0 +1,79 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 25,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 30,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Devel",
+			"destination" : "include/eigen3/unsupported/Eigen",
+			"paths" : 
+			[
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/AdolcForward",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/AlignedVector3",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/ArpackSupport",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/AutoDiff",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/BVH",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/EulerAngles",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/FFT",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/IterativeSolvers",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/KroneckerProduct",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/LevenbergMarquardt",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/MatrixFunctions",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/MoreVectorization",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/MPRealSupport",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/NonLinearOptimization",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/NumericalDiff",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/OpenGLSupport",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/Polynomials",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/Skyline",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/SparseExtra",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/SpecialFunctions",
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/Splines"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Devel",
+			"destination" : "include/eigen3/unsupported/Eigen",
+			"paths" : 
+			[
+				"build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen/src"
+			],
+			"type" : "directory"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "_deps/eigen-build/unsupported/Eigen",
+		"source" : "build/cp312-cp312-linux_x86_64/_deps/eigen-src/unsupported/Eigen"
+	}
+}

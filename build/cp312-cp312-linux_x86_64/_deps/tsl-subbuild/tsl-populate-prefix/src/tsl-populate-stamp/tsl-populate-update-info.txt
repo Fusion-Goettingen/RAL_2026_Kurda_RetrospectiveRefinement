@@ -1,0 +1,7 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The patch step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+command (connected)=/tmp/pip-build-env-toyxh6h8/normal/lib/python3.12/site-packages/cmake/data/bin/cmake;-Dcan_fetch=YES;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/home/aaron/projects/RAL_2026_Kurda_RetrospectiveRefinement/build/cp312-cp312-linux_x86_64/_deps/tsl-subbuild/tsl-populate-prefix/tmp/tsl-populate-gitupdate.cmake
+command (disconnected)=/tmp/pip-build-env-toyxh6h8/normal/lib/python3.12/site-packages/cmake/data/bin/cmake;-Dcan_fetch=NO;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/home/aaron/projects/RAL_2026_Kurda_RetrospectiveRefinement/build/cp312-cp312-linux_x86_64/_deps/tsl-subbuild/tsl-populate-prefix/tmp/tsl-populate-gitupdate.cmake
+work_dir=/home/aaron/projects/RAL_2026_Kurda_RetrospectiveRefinement/build/cp312-cp312-linux_x86_64/_deps/tsl-src

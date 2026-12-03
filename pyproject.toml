@@ -1,0 +1,35 @@
+[build-system]
+requires = ["scikit-build-core", "pybind11"]
+build-backend = "scikit_build_core.build"
+
+[tool.scikit-build]
+build-dir = "build/{wheel_tag}"
+build.verbose = true
+cmake.version = "<4"
+wheel.packages = ["src/retrospectiverefinement"]
+
+[project]
+name = "retrospectiverefinement"
+version = "0.1.0"
+description = "Example Python package with C++ using pybind11"
+authors = [{name = "Aaron Kurda"}]
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+dependencies = [
+    "numpy==1.26.4",
+    "pybind11>=2.11",
+    "scipy",
+    "tqdm",
+    "pyyaml",
+    "matplotlib"
+]
+
+[project.optional-dependencies]
+viz = [
+    "pygame",
+    "PyOpenGL"
+]
+
+[project.scripts]
+retrospectiverefinement = "retrospectiverefinement.cli:main"

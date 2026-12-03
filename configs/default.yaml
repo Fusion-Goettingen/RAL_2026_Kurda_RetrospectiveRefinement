@@ -1,0 +1,45 @@
+preprocessing:
+  deskew: true
+  voxelsize_1: 0.4
+  voxelsize_2: 1.8
+  motion_model: "constant_velocity"
+
+dataloader:
+  type: KITTI
+  base_dir: "/media/aaron/dataset-ssd/datasets/KITTI-odometry"
+  seq: "00"
+  min_range: 3.0
+  max_range: 250.0
+  correct: True # Only used in KITTI dataloader
+  helipr_lidar: "Ouster"
+
+mapping:
+  voxelsize: 0.5
+  max_points_per_voxel: 5
+  min_keyframe_distance: -1.0
+  max_keyframe_distance: -1.0
+  voxel_prune_distance: -1.0
+
+registration:
+  adaptive_threshold: True
+  min_motion_threshold: 0.1
+  tau: 1.0
+  max_matching_distance: 3.0
+  max_icp_iterations: 100
+  min_icp_magnitude: 0.00001
+  min_num_correspondences: 300
+  adaptive_min_num_correspondeces_factor: 0.5
+  levenberg_alpha: 1.0
+  levenberg_lambda: 0.0
+  outer_threads: 5
+  inner_threads: 4
+
+posegraph:
+  gating_distance: 0.5
+  max_iterations: 100
+  min_optimization_magnitude: 0.00001
+  tau: 0.5
+  optimize: True
+  only_last: False
+  
+  
