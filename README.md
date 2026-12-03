@@ -8,9 +8,9 @@
     <br />
     <a href="https://arxiv.org/abs/2503.21293">Paper</a>
     <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
-    <a href="https://gitlab.gwdg.de/kurda/graphzahl/-/blob/main/README.md#pencil-citation">Citation</a>
+    <a href="https://github.com/Fusion-Goettingen/RAL_2026_Kurda_RetrospectiveRefinement#pencil-citation">Citation</a>
     <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
-    <a href="https://gitlab.gwdg.de/kurda/graphzahl/-/blob/main/README.md#mailbox-contact">Contact</a>
+    <a href="https://github.com/Fusion-Goettingen/RAL_2026_Kurda_RetrospectiveRefinement#mailbox-contact">Contact</a>
   <br />
   <br />
   <h2>GOLEM</h2>
@@ -47,8 +47,8 @@ sudo apt install \
 
 Clone the repository, create a Python 3.12 virtual environment and install our software:
 ```sh
-git clone https://gitlab.gwdg.de/kurda/graphzahl.git
-cd graphzahl
+git clone https://github.com/Fusion-Goettingen/RAL_2026_Kurda_RetrospectiveRefinement
+cd RAL_2026_Kurda_RetrospectiveRefinement
 
 python3.12 -m venv .venv
 source .venv/bin/activate
@@ -170,7 +170,7 @@ python3 src/python/cli.py \
 ```
 
 ## :bug: Found a Bug or Want to Contribute ?
-Feel free to open an [Issue](https://gitlab.gwdg.de/kurda/graphzahl) or [Pull Request](https://gitlab.gwdg.de/kurda/graphzahl)
+Feel free to open an [Issue](https://github.com/Fusion-Goettingen/RAL_2026_Kurda_RetrospectiveRefinement) or [Pull Request](https://github.com/Fusion-Goettingen/RAL_2026_Kurda_RetrospectiveRefinement)
 
 ## :mailbox: Contact
 

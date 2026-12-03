@@ -128,7 +128,6 @@ struct VoxelHashMap3T {
         const Eigen::Matrix<T,3,1> center = pose.translation().template cast<T>();
         T max_squared_distance = max_dist * max_dist;
         V center_voxel = calculate_voxel(center);
-        // Might be faster than the above
         // Use a vector to store keys to erase
         std::vector<V> keys_to_erase;
         keys_to_erase.reserve(map.size());
@@ -178,7 +177,6 @@ struct VoxelHashMap3T {
                 
                 for (const auto& o : NEIGHBOR_OFFSETS) {
                     V search_voxel = voxel + V(o[0], o[1], o[2]);
-                    // TODO: maybe I have to remove the reference
                     const auto& search = this->map.find(search_voxel);
                     
                     if (search != this->map.end()) {
